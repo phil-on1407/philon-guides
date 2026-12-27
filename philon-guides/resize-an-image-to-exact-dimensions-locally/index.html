@@ -1,0 +1,40 @@
+<!-- philon.site guide finder v1 --><!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Resize an image to exact dimensions locally</title>
+<link rel="canonical" href="https://philon.site/blog/resize-an-image-to-exact-dimensions-locally">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#172e32;background:#f5f6ef;font:17px/1.6 system-ui,sans-serif}
+main{max-width:840px;margin:auto;padding:36px 5% 80px}
+header,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #c5d3ca;padding-bottom:18px;font-weight:700}
+h1,h2{line-height:1.14;letter-spacing:-.035em;margin:0}
+h1{font-size:clamp(34px,6vw,58px);margin-top:38px}
+h2{font-size:24px}
+a{color:#086856;text-underline-offset:4px}
+article,section{padding:clamp(16px,4vw,28px);margin:18px 0;background:white;border:1px solid #d9dfda;border-radius:14px}
+small{color:#44625f;font-size:14px}
+label,button{cursor:pointer}
+input[type=checkbox]{width:19px;height:19px;accent-color:#086856;vertical-align:middle}
+input[type=search]{width:100%;font:inherit;padding:15px;border-radius:10px;border:1px solid #779790}
+button,nav a{background:#086856;color:white;border:none;padding:9px 15px;border-radius:8px;font:inherit;text-decoration:none}
+nav{margin:25px 0}
+p{overflow-wrap:anywhere}
+@media print{body{background:white}nav{display:none}section{break-inside:avoid}}
+</style></head><body><main><header><a href="https://philon.site">phil.on</a> <small>Browser tools · Field guides</small></header>
+<h1>Resize an image to exact dimensions locally</h1><p>Keep Preserve aspect ratio checked to scale from Width (px), or uncheck it for an exact Height (px) and export locally.</p>
+<nav><a href="https://philon.site/free-tools/image-resize">Open Image Resizer ↗</a>
+<a href="data:text/markdown;base64,IyBSZXNpemUgYW4gaW1hZ2UgdG8gZXhhY3QgZGltZW5zaW9ucyBsb2NhbGx5CgpLZWVwIFByZXNlcnZlIGFzcGVjdCByYXRpbyBjaGVja2VkIHRvIHNjYWxlIGZyb20gV2lkdGggKHB4KSwgb3IgdW5jaGVjayBpdCBmb3IgYW4gZXhhY3QgSGVpZ2h0IChweCkgYW5kIGV4cG9ydCBsb2NhbGx5LgoKVGhpcyBndWlkZSB3YXMgZ2VuZXJhdGVkIHdpdGggQUkgdXNpbmcgdGhlIHB1Ymxpc2hlZCBwaGlsb24uc2l0ZSBkb2N1bWVudGF0aW9uLgoKIyMgQ2hvb3NlIHByb3BvcnRpb25hbCBvciBleGFjdCBzaXppbmcKCk1hdGNoIHRoZSBzaXppbmcgbW9kZSB0byB5b3VyIGxheW91dCBjb25zdHJhaW50LiBEcm9wIGEgUE5HLCBKUEVHLCBXZWJQLCBBVklGLCBHSUYsIG9yIEJNUCBpbWFnZSB1cCB0byA2NCBNaUIgaW50byB0aGUgdXBsb2FkIGFyZWEsIHRoZW4gZW50ZXIgV2lkdGggKHB4KSBmcm9tIDEgdG8gOCwxOTIgd2hpbGUga2VlcGluZyBQcmVzZXJ2ZSBhc3BlY3QgcmF0aW8gY2hlY2tlZCB0byBwcmV2ZW50IGRpc3RvcnRpb24uCgpVbmNoZWNrIFByZXNlcnZlIGFzcGVjdCByYXRpbyBvbmx5IGZvciBmaXhlZC1mcmFtZSBvdXRwdXRzLCB0aGVuIHNldCBIZWlnaHQgKHB4KSB1cCB0byA4LDE5Mi4gUGljayBXZWJQLCBKUEVHLCBvciBQTkcsIGFkanVzdCBRdWFsaXR5ICglKSBmcm9tIDEgdG8gMTAwLCBhbmQgY2xpY2sgUmVzaXplIGltYWdlIHRvIHByb2Nlc3MgbG9jYWxseSB3aXRoIEhUTUw1IENhbnZhcyBhbmQgV2ViQXNzZW1ibHkgY29kZWNzLgoKIyMgU2NhbGUgYSBzYW1wbGUgYmFubmVyIGltYWdlCgpTdXBwb3NlIGEgc2FtcGxlIDI0MDAgYnkgMTYwMCBKUEVHIHBob3RvIG11c3QgZml0IGEgMTIwMC1waXhlbC13aWRlIGNhcmQgY2xlYW5seS4gV2l0aCBQcmVzZXJ2ZSBhc3BlY3QgcmF0aW8gZW5hYmxlZCwgZW50ZXJpbmcgMTIwMCBhdXRvbWF0aWNhbGx5IHByb2R1Y2VzIGFuIDgwMC1waXhlbCBoZWlnaHQsIGtlZXBpbmcgY29tcG9zaXRpb24gaW50YWN0IGJlZm9yZSBleHBvcnRpbmcgV2ViUCBhdCBRdWFsaXR5ICglKSA4Mi4KCiMjIENoZWNrIGxpbWl0cyBiZWZvcmUgZG93bmxvYWRpbmcKClByZXZpZXcgdGhlIHJlc3VsdCBiZWZvcmUgZG93bmxvYWRpbmcgdG8gY2F0Y2ggc3RyZXRjaGluZyBhZnRlciB1bmNoZWNraW5nIFByZXNlcnZlIGFzcGVjdCByYXRpby4gUmVzaXppbmcgY2FwcyBhdCA4LDE5MiBwaXhlbHMgcGVyIHNpZGUgYW5kIDMyIG1lZ2FwaXhlbHMgdG90YWwsIHdpdGhvdXQgQUkgc3VwZXItcmVzb2x1dGlvbiBmb3IgdXBzY2FsaW5nLiBCZWNhdXNlIEltYWdlIFJlc2l6ZXIgaGFuZGxlcyBvbmUgaW1hZ2UgYXQgYSB0aW1lLCB1c2UgQmF0Y2ggUmVzaXplIGZvciBtdWx0aXBsZSBmaWxlcy4KClNvdXJjZSDigJQgW0ltYWdlIFJlc2l6ZXJdKGh0dHBzOi8vcGhpbG9uLnNpdGUvZnJlZS10b29scy9pbWFnZS1yZXNpemUpCgpPcmlnaW5hbDogaHR0cHM6Ly9waGlsb24uc2l0ZS9ibG9nL3Jlc2l6ZS1hbi1pbWFnZS10by1leGFjdC1kaW1lbnNpb25zLWxvY2FsbHk=" download="resize-an-image-to-exact-dimensions-locally.md">Save Markdown</a></nav>
+<output id="progress" aria-live="polite"></output>
+<section><h2>Choose proportional or exact sizing</h2>
+<p>Match the sizing mode to your layout constraint. Drop a PNG, JPEG, WebP, AVIF, GIF, or BMP image up to 64 MiB into the upload area, then enter Width (px) from 1 to 8,192 while keeping Preserve aspect ratio checked to prevent distortion.</p><p>Uncheck Preserve aspect ratio only for fixed-frame outputs, then set Height (px) up to 8,192. Pick WebP, JPEG, or PNG, adjust Quality (%) from 1 to 100, and click Resize image to process locally with HTML5 Canvas and WebAssembly codecs.</p>
+<label><input type="checkbox"> Completed step 1</label></section><section><h2>Scale a sample banner image</h2>
+<p>Suppose a sample 2400 by 1600 JPEG photo must fit a 1200-pixel-wide card cleanly. With Preserve aspect ratio enabled, entering 1200 automatically produces an 800-pixel height, keeping composition intact before exporting WebP at Quality (%) 82.</p>
+<label><input type="checkbox"> Completed step 2</label></section><section><h2>Check limits before downloading</h2>
+<p>Preview the result before downloading to catch stretching after unchecking Preserve aspect ratio. Resizing caps at 8,192 pixels per side and 32 megapixels total, without AI super-resolution for upscaling. Because Image Resizer handles one image at a time, use Batch Resize for multiple files.</p>
+<label><input type="checkbox"> Completed step 3</label></section>
+<footer><a href="https://philon.site/blog/resize-an-image-to-exact-dimensions-locally">Original article</a><p><small>This guide was generated with AI using the published philon.site documentation.</small></p></footer>
+<script>
+const boxes = Array.from(document.querySelectorAll('input'));
+function update(){document.getElementById('progress').textContent=boxes.filter(b=>b.checked).length+' of '+boxes.length+' completed'}
+document.addEventListener('change',update);update()
+</script></main></body></html>
